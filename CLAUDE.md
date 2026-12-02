@@ -1,10 +1,10 @@
 # Hatch listener: working notes for Claude
 
-Passive listening for incubation trays: an offline signal lab, synthetic recordings, fixture drawings and a prospective Muscovy hatch-window study. The repo currently holds only the README; another chat started it.
+Passive listening for incubation trays: an offline signal lab, synthetic recordings, fixture drawings and a prospective Muscovy hatch-window study. Stage: Concept. Repo holds `PLAN.md` (the plan and study design) and `study/farm-sheet.md` (printable sheet for recording a hatch). Next: an offline sound lab tested on synthetic recordings.
 
-No page on oasisagritech.org yet.
+Live page: https://oasisagritech.org/products/hatch/ (source in `oasisagritech-site/public/products/hatch/`; its kit copies `farm-sheet.md`, so keep the two in step).
 
-Read `README.md` first.
+Read `README.md` and `PLAN.md` first.
 
 ## Owner and priorities (all Oasis Agritech projects)
 
@@ -22,8 +22,8 @@ Read `README.md` first.
 |---|---|
 | This repo on this PC | `C:\Users\hadda\code\oasis-hatch-listener` |
 | Live website source (deployed) | `C:\Users\hadda\code\oasisagritech-site`, Cloudflare Worker `oasis-agritech-project-catalog`, `npm run deploy` |
-| Website pull request #2 (older copy of the site) | `haddad32-cyber/oasisagritech-website`. It predates Drumline and PivotEye: merging and deploying it as-is would remove them from the live site |
-| Other products | oasis-chicken-sounds-monitoring, oasis-fish-monitoring, ptadsp-observation-tools, oasis-drumline, oasis-hatch-listener, oasis-pivoteye (local folder `pivoteye`), all under `C:\Users\hadda\code\` |
+| Website pull request #2 (older copy of the site) | `haddad32-cyber/oasisagritech-website`. It predates Drumline, PivotEye, Hatch and newer products: merging and deploying it as-is would remove them from the live site |
+| Other products | oasis-chicken-sounds-monitoring, oasis-fish-monitoring, ptadsp-observation-tools, oasis-drumline, oasis-camel-curd-optics, oasis-wool-ridge, oasis-kid-call, oasis-pivoteye (local folder `pivoteye`), all under `C:\Users\hadda\code\` |
 
 Cloud "project threads" on claude.ai also work on these repos and open pull requests from
 `claude/project-thread-*` branches. Check open PRs before changing the same files.
