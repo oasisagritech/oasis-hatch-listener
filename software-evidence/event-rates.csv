@@ -1,0 +1,13 @@
+recording,origin,duration_s,tap_candidates,peep_candidates,taps_per_min,peeps_per_min,clipped_samples,quality,injected_taps,injected_peeps
+synthetic-23-0.wav,synthetic,6.0,0,0,0.0,0.0,0,review,0,0
+synthetic-23-1.wav,synthetic,6.0,1,1,10.0,10.0,0,review,1,1
+synthetic-23-3.wav,synthetic,6.0,3,3,30.0,30.0,0,review,3,3
+synthetic-23-6.wav,synthetic,6.0,6,6,60.0,60.0,0,review,6,6
+synthetic-137-0.wav,synthetic,6.0,0,0,0.0,0.0,0,review,0,0
+synthetic-137-1.wav,synthetic,6.0,1,1,10.0,10.0,0,review,1,1
+synthetic-137-3.wav,synthetic,6.0,3,3,30.0,30.0,0,review,3,3
+synthetic-137-6.wav,synthetic,6.0,6,6,60.0,60.0,0,review,6,6
+synthetic-421-0.wav,synthetic,6.0,0,0,0.0,0.0,0,review,0,0
+synthetic-421-1.wav,synthetic,6.0,1,1,10.0,10.0,0,review,1,1
+synthetic-421-3.wav,synthetic,6.0,3,3,30.0,30.0,0,review,3,3
+synthetic-421-6.wav,synthetic,6.0,6,6,60.0,60.0,0,review,6,6
