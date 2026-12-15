@@ -1,8 +1,8 @@
 # Hatch listener
 
-**Software prototype (TRL 3)** · Tap and peep candidate counts. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+**Concept (TRL 2)** · Tap and peep candidate counts: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
-Can a microphone at an incubation tray pick up tapping and peeping over a running fan? The offline prototype counts candidate sounds in saved recordings. The time to the first crack remains a field question.
+Can a microphone at an incubation tray pick up tapping and peeping over a running fan? The offline tool counts candidate sounds in saved recordings. The time to the first crack remains a field question.
 
 The synthetic checks cover event counting. Testing with real eggs and evaluation of hatch timing are pending.
 
