@@ -1,8 +1,10 @@
 # Hatch listener
 
-Passive listening for incubation trays. A microphone at the tray hears ducklings breathing, peeping and tapping inside the shell, so the farmer knows a hatch is coming without opening the incubator.
+**Software prototype (TRL 3)** · Tap and peep candidate counts. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
 
-**Stage: Concept.** The question and the study are designed. Nothing has been tested on real eggs yet.
+Can a microphone at an incubation tray pick up tapping and peeping over a running fan? The offline prototype counts candidate sounds in saved recordings. The time to the first crack remains a field question.
+
+The synthetic checks cover event counting. Testing with real eggs and evaluation of hatch timing are pending.
 
 Live page and study kit: https://oasisagritech.org/products/hatch/
 
@@ -17,11 +19,17 @@ For Muscovy ducks (about 35 days of incubation), can a fixed sensor warn about 1
 | [`PLAN.md`](PLAN.md) | What the farmer gets, the hardware options, the steps and the Muscovy hatch-window study |
 | [`study/farm-sheet.md`](study/farm-sheet.md) | Printable sheet for recording a hatch: questions for the farmer, setup steps, the log table |
 
-## Next
+## Run the offline sound lab
 
-1. An offline sound lab, tested first on synthetic recordings: taps and peeps mixed into incubator fan noise.
-2. Drawings for a simple holder that keeps the sensor in the same place.
-3. Real Muscovy hatches, then a small device that shows Quiet, Starting or Hatching.
+Install Python 3 and NumPy. From this directory, run:
+
+    python prototype.py demo synthetic
+    python prototype.py measure synthetic/synthetic-23-3.wav
+    python -m pytest -q
+
+Use 16-bit PCM WAV files, one or two channels, 8–96 kHz, 1–120 seconds. Each output row gives the duration, candidate counts and rates, clipped sample count and quality flag. Retain the raw audio and session times. Clipped and silent inputs require review. Opposite-phase stereo channels may cancel when averaged.
+
+The detector compares energy between 1 and 4 kHz with the recording median. Brief broadband transients and longer concentrated sounds are counted separately. Overlapping events, a continuously active tray, changing fan tones and handling noise can defeat this rule. Use manually reviewed recordings from independent hatches before interpreting counts as animal activity or forecasting a hatch.
 
 Part of [Oasis Agritech](https://oasisagritech.org): open, low-cost, offline farm instruments for Egypt.
 

@@ -1,0 +1,22 @@
+$ python -m pytest -p no:cacheprovider -q -rA
+
+.......                                                                  [100%]
+=================================== PASSES ====================================
+________________________________ test_sequence ________________________________
+---------------------------- Captured stdout call -----------------------------
+12 synthetic WAVs checked, including three fan-only controls
+=========================== short test summary info ===========================
+PASSED test_prototype.py::test_sequence
+PASSED test_prototype.py::test_on_other_recordings[8000]
+PASSED test_prototype.py::test_on_other_recordings[16000]
+PASSED test_prototype.py::test_on_other_recordings[44100]
+PASSED test_prototype.py::test_quality[0-silent]
+PASSED test_prototype.py::test_quality[-32768-clipped]
+PASSED test_prototype.py::test_unsupported_format
+7 passed in 2.16s
+
+$ python prototype.py demo ../../evidence/hatch
+
+12 synthetic WAVs checked, including three fan-only controls
+
+Result: 7 passed
