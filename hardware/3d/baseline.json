@@ -1,0 +1,22 @@
+{
+  "tray-clip": {
+    "volume": 5708.0,
+    "bed_area": 167.2,
+    "overhang": 302.8,
+    "size": [
+      22.0,
+      49.0,
+      26.0
+    ]
+  },
+  "mic-cup": {
+    "volume": 2490.1,
+    "bed_area": 289.1,
+    "overhang": 50.4,
+    "size": [
+      25.0,
+      16.0,
+      14.0
+    ]
+  }
+}
