@@ -1,0 +1,142 @@
+{
+ "scad": "hatch.scad",
+ "parts": [
+  {
+   "name": "tray-clip",
+   "define": {
+    "part": "tray-clip"
+   },
+   "stl": "stl/tray-clip.stl",
+   "print_axis": "z",
+   "holes": [],
+   "open": [
+    [
+     11,
+     5.7,
+     10
+    ],
+    [
+     11,
+     5.7,
+     1
+    ]
+   ],
+   "solid": [
+    [
+     11,
+     5.7,
+     23
+    ],
+    [
+     11,
+     30,
+     24
+    ],
+    [
+     11,
+     47,
+     24
+    ],
+    [
+     11,
+     2,
+     1.5
+    ],
+    [
+     11,
+     9,
+     1.5
+    ],
+    [
+     11,
+     2,
+     18
+    ],
+    [
+     11,
+     9,
+     18
+    ]
+   ],
+   "keep_size": [
+    "x",
+    "y",
+    "z"
+   ]
+  },
+  {
+   "name": "mic-cup",
+   "define": {
+    "part": "mic-cup"
+   },
+   "stl": "stl/mic-cup.stl",
+   "print_axis": "z",
+   "holes": [
+    [
+     [
+      0,
+      0,
+      1
+     ],
+     "z",
+     3
+    ],
+    [
+     [
+      0,
+      0,
+      8
+     ],
+     "z",
+     9.9
+    ]
+   ],
+   "open": [
+    [
+     14,
+     0,
+     4
+    ],
+    [
+     17.5,
+     0,
+     4
+    ]
+   ],
+   "solid": [
+    [
+     0,
+     6.5,
+     8
+    ],
+    [
+     12,
+     4.1,
+     4
+    ],
+    [
+     12,
+     0,
+     1
+    ],
+    [
+     12,
+     0,
+     7.2
+    ],
+    [
+     -6.5,
+     0,
+     8
+    ]
+   ],
+   "keep_size": [
+    "x",
+    "y",
+    "z"
+   ],
+   "min_saving": 0,
+   "why": "small cup: the bore wall (3 mm) and the arm socket set nearly all the plastic; blended and softened only"
+  }
+ ]
+}
