@@ -33,6 +33,12 @@ The detector compares energy between 1 and 4 kHz with the recording median. Brie
 
 Part of [Oasis Agritech](https://oasisagritech.org): open, low-cost, offline farm instruments for Egypt.
 
+## Cite
+
+Haddad H. (2026). Hatch listener v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847307
+
+This DOI always resolves to the latest archived version.
+
 ## License
 
 - Software: MIT, see [LICENSE](LICENSE).
