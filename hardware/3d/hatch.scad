@@ -11,7 +11,7 @@ module tray_clip() {
   difference() {
     // side profile: legs taper from 22 mm at the top to 18 mm at the bed, rounded top corners
     ext_y(0, tray_t + 8) offset(r=1) offset(delta=-1) polygon([[2, 0], [20, 0], [22, 17], [22, 26], [0, 26], [0, 17]]);
-    translate([-1, 4, -1]) cube([30, tray_t + 0.4, 21]);
+    translate([-1, 4, -1]) cube([30, tray_t + 0.4 + 2*mat_fit, 21]);
     // pointed windows through both legs (64-degree roof: no bridging)
     ext_y(-1, tray_t + 9) hull() { translate([11, 7.8]) circle(r=4.5); translate([11, 16.5]) circle(r=0.5); }
   }
@@ -33,9 +33,9 @@ module mic_cup() {
   }
 }
 
-if (part == "tray-clip") tray_clip();
-if (part == "mic-cup") mic_cup();
-if (part == "all") {
+mat_scale() if (part == "tray-clip") tray_clip();
+mat_scale() if (part == "mic-cup") mic_cup();
+mat_scale() if (part == "all") {
   translate([0, 0, 0]) tray_clip();
   translate([50, 20, 0]) mic_cup();
 }
