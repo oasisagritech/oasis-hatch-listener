@@ -1,0 +1,51 @@
+# SPDX-FileCopyrightText: 2026 Hicham Haddad (Oasis Agritech)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Open Know-How (OKH) manifest, format v2.4 from the Internet of Production Alliance
+# (https://github.com/iop-alliance/OpenKnowHow). It lists, in machine-readable form, where the
+# documentation that DIN SPEC 3105-1 and the OSHWA definition ask for lives in this repository,
+# so that open hardware search engines and reviewers can find it.
+
+okhv = "2.4"
+name = "Hatch listener"
+repo = "https://github.com/oasisagritech/oasis-hatch-listener"
+version = "0.2.0"
+release = "https://doi.org/10.5281/zenodo.24847307"
+license = "MIT AND CERN-OHL-P-2.0 AND CC-BY-4.0"
+licensor = "Hicham Haddad (Oasis Agritech) <info@oasisagritech.org>"
+organization = "Oasis Agritech"
+function = "A microphone at the incubator tray listens for ducklings tapping and peeping inside the shell, to test whether a farmer can tell a Muscovy hatch is coming without opening the door. First study: can it warn about 12 hours ahead? Research design at technology readiness level 2: not yet field-tested."
+documentation-language = "en"
+technology-readiness-level = "OTRL-2"
+documentation-readiness-level = "ODRL-2"
+publication = "https://doi.org/10.5281/zenodo.24847307"
+readme = "README.md"
+contribution-guide = ".github/CONTRIBUTING.md"
+manufacturing-instructions = "hardware/3d/README.md"
+source = ["hardware/3d/hatch.scad", "hardware/3d/oasis_lib.scad"]
+
+[[image]]
+location = "hardware/3d/preview.png"
+depicts = "Preview of the Hatch listener design"
+
+[[part]]
+name = "mic cup"
+tsdc = "3DP"
+export = ["hardware/3d/stl/mic-cup.stl"]
+[part.outer-dimensions]
+width = 25.0
+depth = 16.0
+height = 14.0
+
+[[part]]
+name = "tray clip"
+tsdc = "3DP"
+export = ["hardware/3d/stl/tray-clip.stl"]
+[part.outer-dimensions]
+width = 22.0
+depth = 49.0
+height = 26.0
+
+[[software]]
+release = "https://doi.org/10.5281/zenodo.24847307"
+installation-guide = "README.md"
