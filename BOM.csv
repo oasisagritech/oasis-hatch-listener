@@ -1,0 +1,10 @@
+variant,ref,part,spec,qty,unit_usd_low,unit_usd_high,source
+Phone study kit,P1,Used Android phone,"Any phone with a voice recorder app that saves WAV or high-quality audio; flight mode during recording. A phone you already own costs nothing",1,0,60,Already owned / local used-phone market
+Phone study kit,M1,Wired clip-on (lapel) microphone with 3 m cable,"3.5 mm TRRS or USB-C plug to match the phone; only the microphone goes inside the incubator, the phone stays outside",1,5,15,Local electronics or phone-accessory shop
+Phone study kit,M2,microSD card 32 GB,"Holds several days of recording; copy files off once a day",1,5,9,Local electronics shop
+Phone study kit,PS1,Phone charger and 2 m cable,Phone stays plugged in for the whole recording,1,4,8,Local phone-accessory shop
+Phone study kit,E1,Heat-tolerant tape and cable clip,Holds the microphone in the same place above the tray for every hatch,1,1,3,Any hardware shop
+Phone study kit,D1,Printed farm sheet,farm-sheet.md in this kit; one per incubator per hatch,1,0,1,Print locally
+Contact sensor add-on,S1,Piezo disc 27 mm with leads,"Taped under the egg tray; picks up tapping through the tray and ignores most fan noise in the air",2,1,2,Local electronics shop
+Contact sensor add-on,W1,3.5 mm TRRS plug with 2 m shielded cable,"Wire the piezo to the microphone contacts; a 1 MΩ resistor across the piezo keeps the signal steady",1,2,4,Local electronics shop
+Contact sensor add-on,R1,1 MΩ resistor,Across the piezo leads,1,0,1,Local electronics shop
