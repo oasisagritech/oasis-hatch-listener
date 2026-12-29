@@ -5,14 +5,14 @@ type: software
 title: 'Hatch listener: passive acoustic monitoring of incubation trays'
 abstract: 'Passive listening for incubation trays: an offline signal lab, synthetic recordings, fixture
   drawings and a prospective Muscovy duck hatch-window study protocol. It is a concept; no recordings
-  from real hatches have been analysed yet.
-  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
+  from real hatches have been analysed yet. Version 0.2.0 adds published software checks on synthetic
+  data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.2.0
+version: 0.3.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-hatch-listener
 url: https://oasisagritech.org/products/hatch/

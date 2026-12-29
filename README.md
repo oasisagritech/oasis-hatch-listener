@@ -35,7 +35,7 @@ Part of [Oasis Agritech](https://oasisagritech.org): open, low-cost, offline far
 
 ## Cite
 
-Haddad H. (2026). Hatch listener v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847307
+Haddad H. (2026). Hatch listener v0.3.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847307
 
 This DOI always resolves to the latest archived version.
 
